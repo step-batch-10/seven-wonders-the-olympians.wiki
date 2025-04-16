@@ -1,3 +1,3 @@
 Mockups
 
-![landing 1A](/mockups/1.png)
+![landing 1A](/step-batch-10/seven-wonders-the-olympians/wiki/mockups/1.png)
